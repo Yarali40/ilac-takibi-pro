@@ -27,7 +27,7 @@ jobs:
       - name: v0.2 ZIP dosyasını aç
         run: |
           mkdir -p source
-          unzip -q ILAC_TAKIBI_PRO_ANDROID_v0_2_1_TEST_BILDIRIMI.zip -d source
+          unzip -q ILAC_TAKIBI_PRO_ANDROID_v0_2_2_BOOT_FIX.zip -d source
           PROJECT_DIR="$(dirname "$(find source -name settings.gradle -print -quit)")"
           test -n "$PROJECT_DIR"
           echo "PROJECT_DIR=$PROJECT_DIR" >> "$GITHUB_ENV"
